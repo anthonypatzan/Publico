@@ -1,0 +1,10 @@
+debug/ErrorManager.o
+debug/LexicalAnalyzer.o
+debug/MainWindow.o
+debug/NodoAST.o
+debug/ReportGenerator.o
+debug/SyntaxAnalyzer.o
+debug/Token.o
+debug/main.o
+debug/qrc_qmake_qmake_qm_files.o
+debug/moc_MainWindow.o

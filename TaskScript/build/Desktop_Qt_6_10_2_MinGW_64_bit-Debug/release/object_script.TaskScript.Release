@@ -1,0 +1,10 @@
+release/ErrorManager.o
+release/LexicalAnalyzer.o
+release/MainWindow.o
+release/NodoAST.o
+release/ReportGenerator.o
+release/SyntaxAnalyzer.o
+release/Token.o
+release/main.o
+release/qrc_qmake_qmake_qm_files.o
+release/moc_MainWindow.o
